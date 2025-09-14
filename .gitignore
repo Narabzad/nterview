@@ -1,0 +1,17 @@
+# Large files that shouldn't be in git
+*.faiss
+*.csv
+*.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.DS_Store
+*.log
+temp/
+tmp/
