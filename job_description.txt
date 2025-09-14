@@ -1,0 +1,21 @@
+We are looking for a highly motivated Machine Learning Engineer to join our AI Research team. In this role, you will be responsible for building scalable machine learning pipelines and deploying predictive models into production environments.
+
+**Responsibilities:**
+- Design, implement, and optimize ML models using Python and PyTorch.
+- Work with large-scale datasets and conduct data preprocessing and feature engineering.
+- Collaborate with data scientists, backend engineers, and product managers to integrate ML models into products.
+- Monitor model performance and retrain models as needed.
+- Contribute to research papers and internal technical documentation.
+
+**Qualifications:**
+- 2+ years of experience in machine learning or applied AI.
+- Strong knowledge of Python, scikit-learn, and deep learning frameworks (e.g., TensorFlow, PyTorch).
+- Experience with cloud platforms like AWS or GCP.
+- Familiarity with MLOps tools and CI/CD workflows is a plus.
+- Excellent communication and teamwork skills.
+
+**Preferred:**
+- MSc or PhD in Computer Science, Machine Learning, or related field.
+- Prior experience deploying models in real-time systems.
+
+Location: Remote or San Francisco preferred.
